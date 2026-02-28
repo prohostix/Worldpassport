@@ -1,0 +1,5 @@
+/* Root container - no constraints */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
