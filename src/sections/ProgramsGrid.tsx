@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import * as Icons from 'lucide-react';
 import { useData } from '../context/DataContext';
@@ -84,12 +85,6 @@ export default function ProgramsGrid({ showHeader = true }: { showHeader?: boole
     return () => ctx.revert();
   }, [showHeader, programs]);
 
-  const scrollToContact = () => {
-    const element = document.querySelector('#contact');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
 
   return (
     <section
@@ -148,13 +143,13 @@ export default function ProgramsGrid({ showHeader = true }: { showHeader?: boole
                       {program.description}
                     </p>
                     <div className="mt-auto">
-                      <button
-                        onClick={scrollToContact}
+                      <Link
+                        to={`/programs/${program.id}`}
                         className="flex items-center gap-2 text-gold font-medium text-sm group/btn hover:text-gold-light transition-colors"
                       >
                         Explore Program
                         <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
-                      </button>
+                      </Link>
                     </div>
                   </div>
                 </div>

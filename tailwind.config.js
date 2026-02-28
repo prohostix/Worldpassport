@@ -39,9 +39,9 @@ module.exports = {
           foreground: "hsl(var(--card-foreground))",
         },
         gold: {
-          DEFAULT: "#D4A03A",
-          light: "#F5D78E",
-          dark: "#B8860B",
+          DEFAULT: "#CD3431",
+          light: "#E34E4C",
+          dark: "#A62523",
         },
         navy: {
           DEFAULT: "#0B0F17",
@@ -65,7 +65,7 @@ module.exports = {
         xs: "0 1px 2px 0 rgb(0 0 0 / 0.05)",
         card: "0 18px 50px rgba(0, 0, 0, 0.35)",
         "card-hover": "0 25px 60px rgba(0, 0, 0, 0.45)",
-        gold: "0 8px 25px rgba(212, 160, 58, 0.3)",
+        gold: "0 8px 25px rgba(205, 52, 49, 0.3)",
       },
       keyframes: {
         "accordion-down": {

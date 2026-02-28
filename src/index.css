@@ -12,19 +12,19 @@
     --card-foreground: 220 20% 97%;
     --popover: 220 25% 8%;
     --popover-foreground: 220 20% 97%;
-    --primary: 43 65% 53%;
-    --primary-foreground: 220 30% 5%;
+    --primary: 1 61.4% 49.8%;
+    --primary-foreground: 0 0% 100%;
     --secondary: 220 20% 12%;
     --secondary-foreground: 220 20% 97%;
     --muted: 220 20% 15%;
     --muted-foreground: 215 15% 65%;
-    --accent: 43 65% 53%;
-    --accent-foreground: 220 30% 5%;
+    --accent: 1 61.4% 49.8%;
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 220 15% 18%;
     --input: 220 15% 18%;
-    --ring: 43 65% 53%;
+    --ring: 1 61.4% 49.8%;
     --radius: 0.625rem;
   }
 }
@@ -79,16 +79,16 @@
   }
 
   .gold-accent {
-    color: #D4A03A;
+    color: #CD3431;
   }
 
   .btn-primary {
-    @apply bg-[#D4A03A] text-[#0B0F17] px-6 py-3 rounded-[10px] font-semibold text-sm transition-all duration-300;
+    @apply bg-[#CD3431] text-white px-6 py-3 rounded-[10px] font-semibold text-sm transition-all duration-300;
   }
 
   .btn-primary:hover {
     @apply transform -translate-y-0.5 scale-[1.01];
-    box-shadow: 0 8px 25px rgba(212, 160, 58, 0.3);
+    box-shadow: 0 8px 25px rgba(205, 52, 49, 0.3);
   }
 
   .card-hover {
@@ -100,7 +100,7 @@
   }
 
   .text-gradient-gold {
-    background: linear-gradient(135deg, #D4A03A 0%, #F5D78E 100%);
+    background: linear-gradient(135deg, #CD3431 0%, #085D98 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

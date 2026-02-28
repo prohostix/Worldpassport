@@ -5,6 +5,7 @@ import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
 import DestinationsPage from './pages/DestinationsPage';
 import ProgramsPage from './pages/ProgramsPage';
+import ProgramDetailsPage from './pages/ProgramDetailsPage';
 import ServicesPage from './pages/ServicesPage';
 import BlogPage from './pages/BlogPage';
 import ContactPage from './pages/ContactPage';
@@ -34,6 +35,7 @@ function App() {
           <Route path="/" element={<Layout><HomePage /></Layout>} />
           <Route path="/destinations" element={<Layout><DestinationsPage /></Layout>} />
           <Route path="/programs" element={<Layout><ProgramsPage /></Layout>} />
+          <Route path="/programs/:id" element={<Layout><ProgramDetailsPage /></Layout>} />
           <Route path="/services" element={<Layout><ServicesPage /></Layout>} />
           <Route path="/blog" element={<Layout><BlogPage /></Layout>} />
           <Route path="/contact" element={<Layout><ContactPage /></Layout>} />
