@@ -3,6 +3,7 @@ import Navbar from './Navbar';
 import { useLocation } from 'react-router-dom';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useData } from '../context/DataContext';
+import { Helmet } from 'react-helmet-async';
 
 interface LayoutProps {
     children: ReactNode;
@@ -23,29 +24,18 @@ export default function Layout({ children }: LayoutProps) {
         return () => clearTimeout(timer);
     }, [pathname]);
 
-    useEffect(() => {
-        if (!seo) return;
-        document.title = seo.title || 'World Passport';
 
-        let metaDesc = document.querySelector('meta[name="description"]');
-        if (!metaDesc) {
-            metaDesc = document.createElement('meta');
-            metaDesc.setAttribute('name', 'description');
-            document.head.appendChild(metaDesc);
-        }
-        metaDesc.setAttribute('content', seo.description || '');
-
-        let metaKeywords = document.querySelector('meta[name="keywords"]');
-        if (!metaKeywords) {
-            metaKeywords = document.createElement('meta');
-            metaKeywords.setAttribute('name', 'keywords');
-            document.head.appendChild(metaKeywords);
-        }
-        metaKeywords.setAttribute('content', seo.keywords || '');
-    }, [seo]);
 
     return (
         <div className="relative bg-navy">
+            {seo && (
+                <Helmet>
+                    <title>{seo.title || 'World Passport'}</title>
+                    <meta name="description" content={seo.description || ''} />
+                    <meta name="keywords" content={seo.keywords || ''} />
+                </Helmet>
+            )}
+
             {/* Noise overlay */}
             <div className="noise-overlay" />
 
